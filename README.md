@@ -8,8 +8,6 @@ A calm little Mac app that does the maths on Mystic Rips packs,<br>shows you any
 
 **No AI · No scraping · No sign up · Your data stays on your Mac**
 
-### [Download the latest version](../../releases/latest)
-
 </div>
 
 ## Screens
