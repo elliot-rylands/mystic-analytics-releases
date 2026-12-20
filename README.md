@@ -1,4 +1,4 @@
-<img src=".github/preview.gif" width="100%" alt="Mystic Analytics: what a pack really costs, before you open it">
+<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.png"><img alt="Mystic Analytics: know what a pack really costs before you open it" src="hero-light.png" width="100%"></picture>
 
 <div align="center">
 
@@ -11,8 +11,6 @@ A calm little Mac app that does the maths on Mystic Rips packs,<br>shows you any
 ### [Download the latest version](../../releases/latest)
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.png"><img alt="Mystic Analytics: know what a pack really costs before you open it" src="hero-light.png" width="100%"></picture>
 
 ## Screens
 
